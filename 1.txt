@@ -1,0 +1,228 @@
+1. Koji od navedenih zahtjeva NE spada u zahtjeve za 5G mreže?
+
+a) Sve navedeno su zahtjevi za 5G mreže
+b) Maksimalna brzina prijenosa podataka 10–20 Gb/s
+c) Kašnjenje (latencija) oko 1 ms i manje
+d) Gustoća uređaja do milijun po km²
+
+2. Koji od navedenih zahtjeva NE spada u zahtjeve za 5G mreže?
+
+a) Raspoloživost 99,999 %
+b) Vrijeme trajanja baterije IoT uređaja i senzora do 10 godina
+c) Vršna spektralna djelotvornost 10–30 b/s/Hz
+d) Sve navedeno su zahtjevi za 5G mreže
+
+3. Tko od navedenih dionika određuje koje su karakteristike i mogućnosti opreme potrebne u jezgrama mreža javnih mobilnih sustava?
+
+a) Industrija mrežne i korisničke opreme
+b) Investitori
+c) Regulatori i WRC (World Radio Conference)
+d) Standardizacijska tijela
+
+4. Koja od navedenih velikih grupa primjena spada u 5G?
+
+a) eMBB (enhanced Mobile Broadband)
+b) eMBB (extended Mobile Broadband)
+c) mMTC (maximum Machine Type Communication)
+d) mMTC (mixed Machine Type Communication)
+
+5. Koje od navedenih standardizacijskih tijela se bavi samo i isključivo standardizacijom javnih mobilnih mreža?
+
+a) Svi navedeni isključivo izrađuju standarde javnih mobilnih mreža
+b) ETSI – European Telecommunications Standards Institute
+c) ITU – International Communication Union
+d) 3GPP – Third Generation Partnership Project
+
+6. Koji od navedenih protokola se može koristiti za interoperabilnost između ostalih?
+
+a) Zigbee
+b) Wi-Fi
+c) Matter
+d) Bluetooth
+
+7. Koji od uređaja ne spada u uređaje pametnog doma?
+
+a) Pametni sat
+b) Pametno grijanje
+c) Pametna utičnica
+d) Pametni telefon
+
+8. Koja su svojstva pametnog doma?
+
+a) Veća polica osiguranja i veća vrijednost doma
+b) Visoka vrijednost instaliranja i veća polica osiguranja
+c) Udobnost i kompatibilnost uređaja
+d) Energetska učinkovitost i veća vrijednost doma
+
+9. Koje su sve primjene koje spadaju u pametni grad?
+
+a) Praćenje razine vode
+b) Sve navedene spadaju
+c) Praćenje kakvoće zraka
+d) Pametno upravljanje prometom
+
+10. Koja od navedenih primjena NE spada u pametni grad?
+
+a) Pametan javni prijevoz
+b) Pametna bolnica
+c) Pametna uprava i vlada
+d) Sve navedene spadaju
+
+11. Koji je jedan od glavnih problema s kojima se suočavaju IoT rješenja?
+
+a) Sigurnost i privatnost
+b) Sigurnost i raspoloživost
+c) Raspoloživost i pouzdanost
+d) Interoperabilnost i raspoloživost
+
+12. Bez kojeg dijela sustava nema pametnog doma?
+
+a) Pametna brava
+b) Pametna rasvjeta
+c) Senzori temperature
+d) Centralni uređaj
+
+13. Gdje je moguće korištenje AI koje donosi značajna poboljšanja u 5G mreži?
+
+a) Poboljšanje korisničkog iskustva
+b) Optimiziranje performansi 5G mreže
+c) Smanjenje troškova 5G mreže
+d) Sve navedeno
+
+14. Što znači kratica RADAR?
+
+a) Radio Detection and Revenue
+b) Radio Decrease and Ranging
+c) Radio Detection and Ranging
+d) Radio Decrease and Reflection
+
+15. Koji od navedenih vizualnih senzora može raditi u svim uvjetima te određuje udaljenost od svih prepreka?
+
+a) LiDAR
+b) RADAR
+c) Ultrazvučni senzor
+d) Kamera
+
+16. Koji od navedenih senzora nisu potrebni za potpuno autonomnu vožnju?
+
+a) RADAR i LiDAR
+b) Svi navedeni su potrebni
+c) GPS i IMU
+d) Ultrazvučni senzor i kamera
+
+17. Koji entiteti 4G jezgra mreže čuvaju podatke o krajnjim korisnicima pojedine mreže?
+
+a) S-GW (Serving Gateway) i P-GW (Packet Gateway)
+b) HSS (Home Subscriber Server) i PCRF (Policy Control and Charging Rules Function)
+c) PCRF (Policy Control and Charging Rules Function) i P-GW (Packet Gateway)
+d) MME (Mobile Management Entity) i HSS (Home Subscriber Server)
+
+18. Kratica za 4G sustav LTE znači:
+
+a) Last Total Enhancement
+b) Long Term Enhancement
+c) Last Temperature Equation
+d) Long Term Evolution
+
+19. Koji entitet 5G jezgra mreže prenosi podatke prometa krajnjih korisnika (traffic payload)?
+
+a) UDM (Unified Data Management)
+b) SMF (Session Management Function)
+c) AMF (Access and Mobility Management Function)
+d) UPF (User Plane Function)    20. Prema standardima, koliko je dozvoljeno povećanje temperature ljudskog tijela uslijed neionizirajućeg zračenja?
+
+a) 1 stupanj Celzija
+b) 0,1 stupanj Celzija
+c) 1,5 stupanj Celzija
+d) 6 stupnjeva Celzija
+
+21. SAM Phantom izrađen je od:
+
+a) Dielektrika približno iste dielektrične konstante kao ljudsko tijelo
+b) Tkiva sličnih ljudskom tkivu
+c) Većinom vode da simulira ljudsko tijelo
+d) Može biti od svega navedenog
+
+22. Koja od ovih tvrdnji je točna?
+
+a) Neionizirajućem EM zračenju treba biti izložen što kraće i to što nižim snagama zračenja
+b) Neionizirajućem EM zračenju treba biti izložen što dulje i to što nižim zračenja
+c) Neionizirajućem EM zračenju treba biti izložen što dulje i to što nižim snagama zračenja
+d) Neionizirajućem EM zračenju treba biti izložen što kraće i to što višim snagama zračenja
+
+23. Kako neionizirajuće zračenje dominantno djeluje na ljudski organizam?
+
+a) Može promijeniti strukturu molekula ljudskog tijela
+b) Sve navedeno
+c) Termalnim i netermalnim efektima
+d) Dominantno zagrijava tkiva
+
+24. Koja je granična frekvencija između ionizirajućih i neionizirajućih zračenja?
+
+a) 10¹⁶ do 10¹⁸ Hz
+b) 1000 GHz do 10¹⁴ Hz
+c) 10¹⁴ do 10¹⁶ Hz
+d) 10 do 1000 GHz
+
+25. Koji od navedenih izvora neionizirajućeg zračenja zrači najjačom snagom?
+
+a) TV odašiljač
+b) Mobilna postaja
+c) Radar
+d) Bazna postaja
+
+1. Pitanje 1/9
+Tekst: EM zračenju je dobro biti izložen što kraće i to što većoj snazi.  
+ Ponuđeni odgovori:
+ ◆ True
+ ▲ False (Točan odgovor)
+2. Pitanje
+Tekst: Koja je mjera za primljeno zračenje ljudskog tijela u neionizirajućem području?  
+ Ponuđeni odgovori:
+ ▲ SAR (Special Absorption Response) u W/m²  
+ ◆ SAR (Special Acoustic Rate) u W/m²  
+ ● SAR (Specific Absorption Rate) u W/kg (Točan odgovor)  
+ ■ SAR (Specific Absorption Radiation) u W/kg  
+3. Pitanje
+Tekst: Kako neionizirajuće zračenje dominantno djeluje na ljudski organizam?  
+ Ponuđeni odgovori:
+ ▲ dominantno zagrijava tkiva  
+ ◆ može promijeniti strukturu molekula ljudskog tijela  
+ ● termalnim i netermalnim učincima (Točan odgovor)  
+ ■ nisu navedena  
+4. Pitanje
+Tekst: SAM phantom je izrađen od:  
+ Ponuđeni odgovori:
+ ▲ većinom vode da simulira ljudsko tijelo  
+ ◆ od dielektrika približno iste dielektrične konstante kao tkivo (Točan odgovor)  
+ ● tkiva osjetljivih životinja  
+ ■ ništa od svega navedenog  
+5. Pitanje
+Tekst: Koji od navedenih izvora neionizirajućeg zračenja je najopasniji za ljudsko zdravlje?  
+ Ponuđeni odgovori:
+ ▲ bazna postaja  
+ ◆ mikrovalna pećnica  
+ ● mobilna postaja  
+ ■ radar (Točan odgovor)  
+6. Pitanje
+Tekst: Koji od navedenih izvora neionizirajućeg zračenja zrači najjačom snagom?  
+ Ponuđeni odgovori:
+ ▲ bazna postaja  
+ ◆ mikrovalna pećnica (Točan odgovor)  
+ ● mobilna postaja  
+ ■ Wi Fi router  
+7. Pitanje
+Tekst: Prema standardima, uslijed neionizirajućeg zračenja dozvoljeno je povećanje temperature ljudskog tijela od 1 stupanj C  
+ Ponuđeni odgovori:
+ ◆ True (Točan odgovor)  
+ ▲ False  
+8. Pitanje
+Tekst: Standard dozvoljava maksimalno zagrijavanje tijela 10x manje od prvih mogućih oštećenja za profesionalnu izloženost  
+ Ponuđeni odgovori:
+ ◆ True (Točan odgovor)  
+ ▲ False  
+9. Pitanje
+Tekst: Standard dozvoljava maksimalno zagrijavanje tijela još 5x manje od profesionalne izloženosti za opću populaciju  
+ Ponuđeni odgovori:
+ ◆ True (Točan odgovor)  
+ ▲ False
