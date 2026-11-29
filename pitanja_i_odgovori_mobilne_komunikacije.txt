@@ -1,0 +1,250 @@
+PITANJA I ODGOVORI – MOBILNE KOMUNIKACIJE, 5G, 4G I SVJETLOVODI Zbirka
+pitanja i odgovora iz razgovora
+
+NAPOMENA U dokumentu su uključena tekstualno prikazana pitanja i
+odgovori iz razgovora. Za nekoliko pitanja poslanih samo kao slike tekst
+pitanja nije bio dostupan u razgovoru; ona su na kraju navedena samo
+prema zabilježenom odgovoru. Odgovori su prepisani prema odgovorima
+danima tijekom razgovora.
+
+============================================================ 1. 5G, IoT,
+PAMETNI DOM, PAMETNI GRAD I EM ZRAČENJE
+============================================================
+
+1.  Koji od navedenih zahtjeva NE spada u zahtjeve za 5G mreže?
+    Odgovor: a) Sve navedeno su zahtjevi za 5G mreže.
+
+2.  Koji od navedenih zahtjeva NE spada u zahtjeve za 5G mreže?
+    Odgovor: d) Sve navedeno su zahtjevi za 5G mreže.
+
+3.  Tko od navedenih dionika određuje koje su karakteristike i
+    mogućnosti opreme potrebne u jezgri mreži javnih mobilnih sustava?
+    Odgovor: d) Standardizacijska tijela.
+
+4.  Koja od navedenih velikih grupa primjena spada u 5G? Odgovor: a)
+    eMBB (enhanced Mobile Broadband).
+
+5.  Koje se standardizacijsko tijelo bavi samo i isključivo
+    standardizacijom javnih mobilnih mreža? Odgovor: d) 3GPP (Third
+    Generation Partnership Project).
+
+6.  Koji se protokol može koristiti za interoperabilnost između ostalih?
+    Odgovor: c) Matter.
+
+7.  Koji uređaj ne spada u uređaje pametnog doma? Odgovor: a) Pametni
+    sat.
+
+8.  Koja su svojstva pametnog doma? Odgovor: d) Energetska učinkovitost
+    i veća vrijednost doma.
+
+9.  Koje primjene spadaju u pametni grad? Odgovor: b) Sve navedene
+    spadaju.
+
+10. Koja primjena NE spada u pametni grad? Odgovor: b) Pametna bolnica.
+
+11. Koji su problemi IoT-a koji još nisu riješeni? Odgovor: a) Sigurnost
+    i privatnost.
+
+12. Bez kojeg dijela sustava nema pametnog doma? Odgovor: d) Centralni
+    uređaj.
+
+13. Gdje AI može donijeti značajna poboljšanja u 5G mreži? Odgovor: d)
+    Sve navedeno.
+
+14. Što znači kratica RADAR? Odgovor: c) Radio Detection and Ranging.
+
+15. Koji vizualni senzor može raditi u svim uvjetima te određuje
+    udaljenosti od prepreka? Odgovor: b) RADAR.
+
+16. Koji senzori nisu potrebni za potpuno autonomnu vožnju? Odgovor: b)
+    Svi navedeni su potrebni.
+
+17. Koji entiteti 4G jezgre mreže čuvaju podatke o krajnjim korisnicima?
+    Odgovor: b) HSS i PCRF.
+
+18. Što znači LTE? Odgovor: d) Long Term Evolution.
+
+19. Koji entitet 5G jezgre prenosi podatke prometa krajnjih korisnika
+    (traffic payload)? Odgovor: d) UPF (User Plane Function).
+
+20. Koliko je prema standardima dozvoljeno povećanje temperature
+    ljudskog tijela uslijed neionizirajućeg zračenja? Odgovor: b) 0,1
+    °C.
+
+21. Od čega je izrađen SAM Phantom? Odgovor: a) Od dielektrika približno
+    iste dielektrične konstante kao ljudsko tijelo.
+
+22. Koja je tvrdnja točna? Odgovor: a) Neionizirajućem EM zračenju treba
+    biti izložen što kraće i uz što niže snage zračenja.
+
+23. Kako neionizirajuće zračenje dominantno djeluje na ljudski
+    organizam? Odgovor: c) Termalnim i netermalnim efektima.
+
+24. Koja je granična frekvencija između ionizirajućih i neionizirajućih
+    zračenja? Odgovor: c) 10 na 14 do 10 na 16 Hz.
+
+25. Koji izvor neionizirajućeg zračenja zrači najjačom snagom?
+    Odgovor: c) Radar.
+
+============================================================ 2. 5G
+MREŽE, SDN, NFV I 4G ARHITEKTURA
+============================================================
+
+1.  Kratica SDN u 5G znači: Odgovor: d) Software Defined Networking.
+
+2.  „Upravljanje i organiziranje mnogih virtualnih mrežnih elemenata uz
+    istodobno osiguravanje od napada i pogrešne konfiguracije”
+    karakteristika je: Odgovor: a) NFV-MANO.
+
+3.  „Mogućnost inteligentnog i fleksibilnog načina programiranja 5G
+    mreže, njezinih aplikacija i usluga” definicija je: Odgovor: a) SDN.
+
+4.  Kratica SDN u 5G znači / navedene karakteristike: Odgovor: a) Sve
+    navedeno su karakteristike SDN.
+
+5.  Koji je od navedenih razmaka između podnosioca dozvoljen u 5G
+    mrežama? Odgovor: b) Svi su dozvoljeni.
+
+6.  Network slicing je tehnologija kojom se: Odgovor: b) Stvaraju
+    višestruke logičke mreže preko iste fizičke infrastrukture.
+
+7.  Koji razmak između podnosioca NE koristi RAN 5G mreža? Odgovor: a)
+    Sve navedeno koristi.
+
+8.  Od čega se sastoji PDU sesija? Odgovor: a) Od tokova podataka s
+    različitim QoS (Quality of Service).
+
+9.  Koja velika grupa primjena spada u 5G? Odgovor: b) uRLLC (ultra
+    Reliable Low Latency Communication).
+
+10. Koja velika grupa primjena spada u 5G? Odgovor: d) mMTC (massive
+    Machine Type Communication).
+
+11. Koji zahtjev NE spada u zahtjeve za 5G mreže? Odgovor: c) Sve
+    navedeno su zahtjevi za 5G mreže.
+
+12. Koji entitet 5G jezgre prenosi korisnički promet (traffic payload)?
+    Odgovor: b) UPF (User Plane Function).
+
+13. Što znači LTE? Odgovor: d) Long Term Evolution.
+
+14. Koji entiteti 4G jezgre čuvaju podatke o krajnjim korisnicima?
+    Odgovor: d) HSS i PCRF.
+
+15. EPS se sastoji od: Odgovor: a) E-UTRAN i EPC.
+
+16. Koji je jedini čvor 4G jezgre koji se brine za signalizaciju oko
+    mobilnosti korisnika? Odgovor: a) MME.
+
+17. Koji je jedini čvor 4G pristupne mreže RAN? Odgovor: d) eNB.
+
+18. Koji sustav/podsustav je zaslužan za konvergenciju fiksnih i
+    mobilnih mreža? Odgovor: d) IMS (IP Multimedia Subsystem).
+
+19. Koji od navedenih dijelova NIJE dio eNB? Odgovor: c) BU (Basic
+    Unit).
+
+20. Koja vrsta MIMO tehnologije se NE koristi u 4G? Odgovor: a) Mo-MIMO
+    (Multioperative MIMO).
+
+21. Koju tehnologiju koristi 4G na zračnom sučelju između MS i BS?
+    Odgovor: a) OFDMA.
+
+22. Koju tehnologiju koristi 4G na zračnom sučelju? Odgovor: c) Sve
+    navedene.
+
+============================================================ 3.
+SVJETLOVODNI KABELI I MJERENJA
+============================================================
+
+1.  Koje područje valnih duljina se koristi za prijenos signala
+    staklenim svjetlovodnim nitima? Odgovor: a) 1260 nm – 1675 nm.
+
+2.  Višemodni stakleni svjetlovod (MM) ima presjek jezgre i plašta:
+    Odgovor: d) 62,5/125 i 50/125 µm.
+
+3.  Koja se modulacija signala koristi u preko 70% svjetlovodnih
+    komunikacija? Odgovor: c) OOK (On-off keying), odnosno AM amplitudna
+    modulacija.
+
+4.  Koja disperzija prevladava kod jednomodnih staklenih svjetlovoda na
+    malim brzinama prijenosa? Odgovor: a) Kromatska.
+
+5.  Koja disperzija prevladava kod višemodnih svjetlovoda? Odgovor: b)
+    Međumodalna.
+
+6.  Jednomodni svjetlovodi G.652 imaju minimalnu materijalnu disperziju
+    na valnoj duljini od približno: Odgovor: d) 1300 nm.
+
+7.  Jednomodni svjetlovodi G.652 imaju minimalne gubitke na valnoj
+    duljini od približno: Odgovor: c) 1550 nm.
+
+8.  Koja disperzija postaje važan faktor kod jednomodnih staklenih
+    svjetlovoda na velikim brzinama prijenosa? Odgovor: c)
+    Polarizacijska.
+
+9.  Staklena jednomodna G.657 nit koristi se u pristupnim mrežama blizu
+    krajnjih korisnika jer: Odgovor: b) Ima sve navedeno.
+
+10. Koja tehnologija za povećanje kapaciteta mreže može istodobno
+    koristiti najveći broj nezavisnih kanala? Odgovor: a) DWDM (Dense
+    Wavelength Division Multiplexing).
+
+11. Kojom snagom zrače odašiljači (laserske diode) u SM niti i zašto je
+    to opasno? Odgovor: b) 1–10 mW; opasno je zbog velike gustoće snage
+    koja može oštetiti oči i tkivo.
+
+12. Koje mrežne tehnologije doprinose konvergenciji fiksnih i mobilnih
+    mreža? Odgovor: c) NFV i SDN.
+
+13. Na kojim slojevima mreže se traže konkurentnost i više tvrtki radi
+    otvorenog pristupa mreži? Odgovor: d) Na svim navedenim slojevima.
+
+14. Koja se topologija najčešće koristi za pristupne mreže? Odgovor: a)
+    Zvijezda (Star).
+
+15. Na kojem nivou mreže se nalaze mali poslovni korisnici i bazne
+    postaje? Odgovor: c) Pristupna mreža.
+
+16. Koje su standardne brzine prijenosa u jednom kanalu svjetlovodne
+    niti? Odgovor: a) 10 Gb/s i 40 Gb/s.
+
+17. Koje su standardne brzine prijenosa u jednom kanalu svjetlovodne
+    niti? Odgovor: a) Sve navedene se koriste.
+
+18. Na kojem nivou mreže se nalaze veliki poslovni korisnici?
+    Odgovor: d) Metro mreža.
+
+19. Završni kabel (pigtail) može biti dugačak i ima: Odgovor: d) 2 m, 5
+    m, 10 m ili kraće; konektor na jednom kraju, a golu nit na drugom.
+
+20. Što je najčešći uzrok smetnji/kvarova u svjetlovodnim mrežama?
+    Odgovor: d) Prljavi i/ili oštećeni konektori.
+
+21. Koliki je dozvoljeni radijus savijanja bez specijalnih G.657 niti?
+    Odgovor: b) 10 cm.
+
+22. Koje su mane mehaničkih spojnica? Odgovor: c) Sve navedeno.
+
+23. Gdje se mogu postavljati svjetlovodni kabeli / kakvih vrsta kabela
+    ima? Odgovor: a) Svi navedeni postoje.
+
+24. Prespojni kabel (patch cord) može biti dugačak i ima: Odgovor: a) 2
+    m, 5 m, 10 m; konektore na oba kraja kabela.
+
+25. Koje su prednosti mehaničkih spojnica? Odgovor: d) Sve navedeno.
+
+26. Što je najčešći uzrok smetnji/kvarova u svjetlovodnim mrežama?
+    Odgovor: d) Prljavi i/ili oštećeni konektori.
+
+============================================================ 4. PITANJA
+POSLANA SAMO KAO SLIKE
+============================================================
+
+U razgovoru je bilo i više pitanja poslanih kao slike. Za njih je u
+razgovoru zabilježen samo odabrani odgovor, bez teksta pitanja:
+
+a b a f t t t b d c c a a b f f f
+
+Napomena: Oznake t/f su prepisane onako kako su dane u odgovorima na
+slikovna pitanja.
